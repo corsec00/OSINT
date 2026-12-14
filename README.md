@@ -28,6 +28,7 @@ IoT services and devices published on the Internet (https://www.shodan.io/)<br /
 Holehe - search for sites that have a specific email registered ((https://github.com/megadose/holehe)<br />
 Epieos - paid (https://epieos.com/)<br />
 IntelBase - paid (https://intelbase.is/)<br />
+[UserSearch](https://usersearch.com/) - freemium email, username and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.<br />
 Lampyre - paid (https://lampyre.io/)<br />
 ## USERS
 Sherlock - Which pages does the user have an account on? (https://github.com/sherlock-project/sherlock)<br />
